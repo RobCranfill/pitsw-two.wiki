@@ -3,7 +3,7 @@ New incarnation of the PITSW. OK, the first one was never incarnated, so maybe t
 
 ## Hardware
  * RP2040 - Feather or ?
- * Display board - has the LEDs (and G-sensor?)
+ * Display board - has the LEDs (and acc-meter?)
  * I/F board - level shifters, resistors
  
 ## Software
